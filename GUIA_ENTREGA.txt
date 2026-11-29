@@ -1,0 +1,10 @@
+GALITO — WEB INTEGRAL PARA ENTREGA ACADÉMICA
+
+1. Abre index.html con Firefox o Chrome. Necesita los archivos de assets/, media/, style.css, script.js y mini-juego.html en sus ubicaciones actuales.
+2. La web contiene una única isla jugable verificada: San Cristóbal. La segunda masa de tierra visible es una formación volcánica escenográfica que NO se atribuye a una segunda isla real ni se presenta como un segundo nivel jugable terminado.
+3. El catálogo contiene cinco vistas individuales 3D aportadas por el autor: Galito, iguana marina, lobo marino, piquero y flamenco. Las demás vistas están señaladas como escenas o hábitats; no se presentan como capturas de los modelos individuales.
+4. El MP4 está en media/galito_demo_60s_1024x768.mp4; la ambientación de la web está en media/ambiente_original_galito.mp3. La mini experiencia web 2D NO es el juego 3D de Unreal.
+5. Pendiente antes de evaluación final: incorporar una captura auténtica de Blender con la interfaz del programa y al menos uno de los modelos abiertos, si el docente requiere evidencia específica del proceso.
+6. GitHub Pages: crea un repositorio público; sube el contenido de ESTA carpeta (index.html en la raíz, NO el ZIP); activa Settings > Pages > Deploy from a branch > main > /(root). Abre el enlace público y prueba imágenes, video, audio y mini-juego.
+7. El Ministerio de Turismo del Ecuador figura como cliente del enunciado académico; NO constituye un patrocinio o aval institucional confirmado.
+8. El sitio funciona sin servicios de pago. Las fichas sobre fauna no deben confundirse con un inventario científico exhaustivo.

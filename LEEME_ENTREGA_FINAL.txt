@@ -1,0 +1,20 @@
+GALITO · SITIO ACADÉMICO — EDICIÓN ACTUALIZADA 2026
+
+Se conservan los archivos de la versión anterior y se añade un apartado con el estado documentado de la Fase 9.
+
+INICIO
+Abre index.html en tu navegador para revisar localmente.
+
+PUBLICACIÓN GRATUITA
+1. Crea repositorio público en GitHub.
+2. Sube el contenido de esta carpeta, no un ZIP sin extraer.
+3. Settings > Pages > Deploy from a branch > main > /(root).
+4. Abre el enlace desde otro navegador y verifica todas las imágenes, el MP4, el audio y el mini-juego.
+5. Entrega ese enlace en EVA.
+
+IMPORTANTE
+- Los modelos 3D y capturas Blender y Unreal están integrados.
+- El video de 60 segundos mantiene las grabaciones disponibles previamente. Si existe una versión más reciente, reemplaza el archivo media/galito_demo_60s_1024x768.mp4 conservando duración, resolución y formato pedidos.
+- La mini experiencia HTML no es una exportación jugable del proyecto Unreal.
+- Solo San Cristóbal se acredita como mapa jugable. Las demás islas son planificación.
+- Las cifras de nuevas especies e inventarios se basan en reportes compartidos de Claude Code y no fueron auditadas directamente contra Unreal Engine.

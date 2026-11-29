@@ -1,0 +1,20 @@
+GALITO — PUBLICACIÓN GRATIS PARA EL PROFESOR
+
+RECOMENDADO POR CONSIGNA: GITHUB PAGES
+1. Entra en https://github.com y crea una cuenta o inicia sesión.
+2. Pulsa New repository. Nombre sugerido: galito-galapagos. Elige Public.
+3. Descarga y descomprime el ZIP. Sube TODOS los archivos y las carpetas del interior a la raíz del repositorio. index.html debe quedar visible en la raíz.
+4. Ve a Settings > Pages > Build and deployment > Deploy from a branch; selecciona main y / (root); Save.
+5. En Settings > Pages pulsa Visit site. Entra desde una ventana privada o tu móvil y comprueba las imágenes, videos y mini-juego.
+6. Copia esa URL (ejemplo orientativo: https://USUARIO.github.io/galito-galapagos/) y pégala en EVA.
+
+OPCIÓN MÁS FÁCIL PARA PREVISUALIZACIÓN RÁPIDA: NETLIFY DROP
+1. Visita https://app.netlify.com/drop/.
+2. Arrastra la carpeta descomprimida del sitio o el ZIP cuando lo acepte.
+3. Comprueba el enlace público de netlify.app y, si necesitas conservarlo, reclama/crea tu cuenta.
+4. Por el requisito del profesor, publica también en GitHub Pages y entrega preferentemente la URL de GitHub Pages.
+
+NOTAS:
+El minijuego del navegador es una demostración independiente. No es el ejecutable Unreal Engine de Windows.
+El enlace de descarga del videojuego completo Windows está pendiente del ZIP Shipping completo; no presentes el EXE suelto como juego.
+El sitio incluye un video académico 60.000 s a 1024x768 y el enlace YouTube https://youtu.be/Asgty6auRiE.

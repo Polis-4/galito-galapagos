@@ -1,0 +1,15 @@
+LISTA DE COMPROBACIÓN PARA EVA — GALITO
+
+[✓] Concepto, especie, personalidad, habilidades, objetivo.
+[✓] Mecánicas, movimiento, interacción, retos educativos.
+[✓] Renders del personaje 3D.
+[✓] Renders y capturas del entorno.
+[✓] Capturas del proceso de Blender.
+[✓] Capturas del proceso de Unreal Engine y Blueprints.
+[✓] Video de 60 s, 1024 × 768, MP4 (local en media/).
+[✓] Enlace al video completo: https://youtu.be/Asgty6auRiE
+[✓] Guía, alcance, documentación y rúbrica.
+[ ] PUBLICAR web en GitHub Pages.
+[ ] VERIFICAR enlace público, YouTube, MP4 y mini-juego en otro dispositivo.
+[ ] ENTREGAR la URL pública de GitHub Pages en EVA.
+[ ] Opcional: publicar ZIP completo funcional de Windows con descarga.
